@@ -61,6 +61,8 @@ Our goal with this project is to build an exhaustive collection of awesome resou
 
 🤗 *Contributions are welcome! If you have recommended papers and resources, please submit pull requests or open issues.*
 
+- **[2026-12-30]** [arXiv 2026] [Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions](https://arxiv.org/abs/2612.49042) [[Code]](https://github.com/ZihanChen1995/asking-or-confirming)
+
 - **[2026-07-18]** [arXiv 2026] [Just A Rather Very Intelligent Spoken Agent (JarvisBench)](https://arxiv.org/abs/2607.16610) [[Project]](https://cchen1436.github.io/jarvis)
 
 - **[2026-07-07]** [arXiv 2026] [LLM Agents for Deliberative Collaboration: A Study on Joint Decision Making Under Partial Observability](https://arxiv.org/abs/2607.06157) [![GitHub stars](https://img.shields.io/github/stars/wcx21/deliberative-collaboration-agents?style=social)](https://github.com/wcx21/deliberative-collaboration-agents)
@@ -297,6 +299,8 @@ Our goal with this project is to build an exhaustive collection of awesome resou
 
 ### 👨🏻‍💻 Software Engineering, Coding
 
+- **[2026-12-30]** [arXiv 2026] [Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions](https://arxiv.org/abs/2612.49042) [[Code]](https://github.com/ZihanChen1995/asking-or-confirming)
+
 - **[2026-06-11]** [arXiv 2026] [Getting Better at Working With You: Compiling User Corrections into Runtime Enforcement for Coding Agents (TRACE)](https://arxiv.org/abs/2606.13174) [![GitHub stars](https://img.shields.io/github/stars/YujunZhou/tellonce?style=social)](https://github.com/YujunZhou/tellonce)
 
 - **[2026-06-03]** [arXiv 2026] [Human Oversight of Agentic Systems in Practice: Examining the Oversight Work, Challenges, and Heuristics of Developers Using Software Agents](https://arxiv.org/abs/2606.05391)
@@ -337,6 +341,8 @@ Our goal with this project is to build an exhaustive collection of awesome resou
 
 
 ### 💬 Conversation System
+
+- **[2026-12-30]** [arXiv 2026] [Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions](https://arxiv.org/abs/2612.49042) [[Code]](https://github.com/ZihanChen1995/asking-or-confirming)
 
 - **[2026-06-17]** [arXiv 2026] [Learning User Simulators with Turing Rewards](https://arxiv.org/abs/2606.19336)
 
